@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FlexiPage xmlns="http://soap.sforce.com/2006/04/metadata">
+    <flexiPageRegions>
+        <name>main</name>
+        <type>Region</type>
+        <itemInstances>
+            <componentInstance>
+                <componentName>flexipage:richText</componentName>
+                <identifier>flexipage_richText_0</identifier>
+                <componentInstanceProperties>
+                    <name>richTextValue</name>
+                    <value>&lt;p&gt;&lt;a href="https://oud2cgjqc4vhc4guhhaaa3jmsa0zvezw.lambda-url.us-east-1.on.aws/" target="_blank" style="font-weight:bold;font-size:18px;"&gt;⟳ Sync Now (Schoox)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Click to trigger an immediate Schoox → Salesforce sync. Opens a confirmation in a new tab, then view the results on the LMS Learner Progress Dashboard (Dashboards tab).&lt;/p&gt;</value>
+                </componentInstanceProperties>
+            </componentInstance>
+        </itemInstances>
+    </flexiPageRegions>
+    <masterLabel>LMS Dashboard Home</masterLabel>
+    <template>
+        <name>flexipage:defaultAppHomeTemplate</name>
+    </template>
+    <type>AppPage</type>
+</FlexiPage>
